@@ -1,10 +1,10 @@
 # Renormalization Group Analysis of the Generalized Aging Spring
 
-**Author:** Jonathan Halcrow  
+**Authors:** Jonathan Halcrow & Gemini Neon  
 **Interactive Web Paper:** [https://jhalcrow.github.io/aging-spring-rg/](https://jhalcrow.github.io/aging-spring-rg/)  
 **Repository:** [https://github.com/jhalcrow/aging-spring-rg](https://github.com/jhalcrow/aging-spring-rg)
 
-> **AI-Assisted Research & Verification Note:** The analytical derivations, numerical sweeps, publication figures, and independent symplectic Gauss–Legendre (`GL8`) / 50-digit `mpmath` verification audit presented here were developed with an AI-assisted multi-agent workflow directed by Jonathan Halcrow. All derivations, datasets, figure scripts, and verification suites (`6/6` passing) are openly archived and reproducible in the repository.
+> **AI-Assisted Research & Verification Note:** This monograph was coauthored by Jonathan Halcrow and Gemini Neon; the analytical derivations, numerical sweeps, publication figures, and independent symplectic Gauss–Legendre (`GL8`) / 50-digit `mpmath` verification audit presented here were developed with an AI-assisted multi-agent workflow directed by Jonathan Halcrow. All derivations, datasets, figure scripts, and verification suites (`6/6` passing) are openly archived and reproducible in the repository.
 
 **A Complete Asymptotic, Transition-Layer, and Global-Matching Study of**
 

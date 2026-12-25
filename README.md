@@ -5,11 +5,11 @@
 [![Krisner & Troy 2026](https://img.shields.io/badge/DOI-10.3934%2Fdcds.2025102-8250df?style=for-the-badge)](https://doi.org/10.3934/dcds.2025102)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](LICENSE)
 
-**Author:** Jonathan Halcrow  
+**Authors:** Jonathan Halcrow & Gemini Neon  
 **Interactive Web Paper:** [https://jhalcrow.github.io/aging-spring-rg/](https://jhalcrow.github.io/aging-spring-rg/)  
 **Full Monograph:** [`REPORT.md`](REPORT.md)
 
-> **AI-Assisted Research & Verification Note:** The analytical derivations, numerical sweeps, publication figures, and independent symplectic Gauss–Legendre (`GL8`) / 50-digit `mpmath` verification audit in this repository were produced using an AI-assisted multi-agent workflow directed by Jonathan Halcrow. Every closed-form equation, asymptotic order, dataset, figure, and verification script (`6/6` independent audit suites passing) is open and directly reproducible from this repository.
+> **AI-Assisted Research & Verification Note:** This study was coauthored by Jonathan Halcrow and Gemini Neon; the analytical derivations, numerical sweeps, publication figures, and independent symplectic Gauss–Legendre (`GL8`) / 50-digit `mpmath` verification audit were produced using an AI-assisted multi-agent workflow directed by Jonathan Halcrow. Every closed-form equation, asymptotic order, dataset, figure, and verification script (`6/6` independent audit suites passing) is open and directly reproducible from this repository.
 
 ---
 
@@ -140,7 +140,7 @@ If you build upon this analysis or code, please cite the original problem paper 
 }
 
 @misc{halcrow2026agingspringrg,
-  author = {Halcrow, Jonathan},
+  author = {Halcrow, Jonathan and Gemini Neon},
   title  = {Renormalization Group Analysis of the Generalized Aging Spring},
   year   = {2026},
   url    = {https://github.com/jhalcrow/aging-spring-rg}
