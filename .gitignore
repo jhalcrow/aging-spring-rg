@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+numerics/data/trajectories.npz
+.DS_Store
+Thumbs.db
+.venv/
